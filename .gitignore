@@ -1,0 +1,24 @@
+# Firebase設定（個人情報）
+utils/firebase.ts
+
+# Node modules
+node_modules/
+
+# Nuxt build / キャッシュ
+.nuxt/
+dist/
+
+# Environment files
+.env
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS / エディタ系
+.DS_Store
+Thumbs.db
+.vscode/

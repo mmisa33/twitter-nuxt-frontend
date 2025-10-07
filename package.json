@@ -1,0 +1,26 @@
+{
+  "name": "twitter-nuxt",
+  "version": "1.0.0",
+  "description": "Twitter風SNSアプリ（Nuxt 4 + Firebase）",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nuxi dev",
+    "build": "nuxi build",
+    "preview": "nuxi preview",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nuxt",
+    "firebase",
+    "sns"
+  ],
+  "author": "Misa Iwamura",
+  "license": "ISC",
+  "dependencies": {
+    "@pinia/nuxt": "^0.11.2",
+    "firebase": "^12.1.0",
+    "nuxt": "^4.0.3",
+    "pinia": "^3.0.3",
+    "pinia-plugin-persistedstate": "^4.5.0"
+  }
+}
